@@ -1,0 +1,70 @@
+body {
+    max-width: 900px;
+}
+
+#controls {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#controls input {
+    width: 60px;
+    font-size: 16px;
+    padding: 5px;
+    margin-left: 10px;
+}
+
+#product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    cursor: pointer;
+}
+
+.product-card h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.product-card p {
+    margin: 5px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+#pagination-container {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    gap: 5px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    text-align: center;
+}
+
+#pagination-container button {
+    background: #0077ff;
+    border: none;
+    padding: 8px 12px;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#pagination-container button:hover {
+    background-color: #005bbb;
+}
+
+#pagination-container button.active {
+    background-color: #003f7f;
+    cursor: default;
+}

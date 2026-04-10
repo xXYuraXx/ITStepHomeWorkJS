@@ -1,0 +1,38 @@
+body {
+    max-width: 700px;
+    background: #f4f4f4;
+    padding: 20px;
+    margin: auto;
+}
+
+.product-detail {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-detail img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.product-info p {
+    margin: 6px 0;
+    color: #444;
+    font-size: 16px;
+}
+
+.back-link {
+    margin-top: 20px;
+    display: inline-block;
+    text-decoration: none;
+    color: #0077ff;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}

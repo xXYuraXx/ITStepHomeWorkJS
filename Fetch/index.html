@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+* {
+    padding: 0px;
+    margin: 0px;
+}
+.section, .search_section {
+    border-bottom: 1px black solid;
+    padding: 10px;
+}
+.search_section {
+    margin-bottom: 20px;
+}
+.section {
+    display: flex;
+    justify-content: space-between;
+}
+.card_label {
+    font-weight: bold;
+}
+input {
+    background: none;
+    border: none;
+    border-bottom: 1px grey solid;
+    max-width: 400px;
+    font-size: 20px;
+}
+.card {
+    background-color: #eee;
+    box-shadow: 10px 10px 20px grey;
+    border: 1px black solid;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    
+    
+}
+.card_info {
+    display: grid;
+    column-fill: auto;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 5vw;
+    justify-content: flex-start;
+}
+.card_info > img {
+    grid-row-start: span 3;
+}
+.double_section {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px black solid;
+}
+.double_section > .section {
+    border: none;
+    gap: 10px;
+}
+button {
+    width: 200px;
+    height: 30px;
+    margin-top: 20px;
+    align-self: center;
+}
+img {
+    height: 120px;
+}
+pre {
+    margin-top: 50px;
+    font-size: 20px;
+}
+
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="search_section">
+            <label for="login_search">Search login</label>
+            <input id="login_search" type="text">
+        </div>
+
+        <div class="card_info">
+        <img id="user_img" src="" alt="no_image">
+        <div class="section">
+            <p class="card_label">Url to github:</p>
+            <a href="" id="card_git">-</a>
+        </div>
+        <div class="section">
+            <p class="card_label">Blog:</p>
+            <a href="" id="card_blog">-</a>
+        </div>
+        <div class="section">
+            <p class="card_label">City:</p>
+            <p id="card_city">-</p>
+        </div>
+        <div class="section">
+            <p class="card_label">Name:</p>
+            <p id="card_name">-</p>
+        </div>
+        <div class="section">
+            <p class="card_label">Email:</p>
+            <p id="card_email">-</p>
+        </div>
+        <div class="section">
+            <p class="card_label">Login:</p>
+            <p id="card_login">-</p>
+        </div>
+        <div class="double_section">
+            <div class="section">
+                <p class="card_label">Followers:</p>
+                <p id="card_followers">0</p>
+            </div>
+            <div class="section">
+                <p class="card_label">Following</p>
+                <p id="card_following">0</p>
+            </div>
+        </div>
+        </div>
+        <button id="search_btn">Find User</button>
+    </div>
+
+
+
+    <script src="./scripts.js"></script>
+</body>
+
+<pre>
+    Logins from API:
+    mojombo
+    pjhyett
+    defunkt
+</pre>
+</html>
